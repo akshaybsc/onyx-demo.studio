@@ -1,0 +1,9 @@
+node_modules
+dist
+.vercel
+server/onyx.db
+server/onyx.db-wal
+server/onyx.db-shm
+.env
+.env.*
+*.log
